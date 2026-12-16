@@ -1,0 +1,97 @@
+{
+  "username": "BenAbdou1001",
+  "name": "ABDALLAH",
+  "fullName": "Benassloun Abdallah",
+  "role": "Full stack & backend engineer building distributed systems",
+  "location": "Algiers, Algeria",
+  "photo": {
+    "file": "avatar.png",
+    "crop": { "left": 70, "top": 28, "size": 320 }
+  },
+  "about": [
+    { "message": "building SAGA: local-first hospital nodes over NATS JetStream + gRPC/mTLS", "date": "today" },
+    { "message": "shipping WaitLESS: React 19 + TanStack console on a Laravel/Reverb API", "date": "this week" },
+    { "message": "ITZA: replaying NASA satellite seasons to rank crop rotations", "date": "Dec 2026" },
+    { "message": "Nadjet: AI crash detection on live road cameras, RTSP + vLLM + PostGIS", "date": "Nov 2026" },
+    { "message": "HemoBox: rewriting a lab information system in NestJS + DDD", "date": "Aug 2026" },
+    { "message": "MCID: 770+ commits on Micro Club's identity platform and its CLI", "date": "2026" },
+    { "message": "init: full stack developer, Algeria", "date": "2021" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "siTypescript" },
+    { "name": "NestJS", "icon": "siNestjs" },
+    { "name": "Next.js", "icon": "siNextdotjs" },
+    { "name": "React", "icon": "siReact" },
+    { "name": "Go", "icon": "siGo" },
+    { "name": "Python", "icon": "siPython" },
+    { "name": "FastAPI", "icon": "siFastapi" },
+    { "name": "Laravel", "icon": "siLaravel" },
+    { "name": "PostgreSQL", "icon": "siPostgresql" },
+    { "name": "Redis", "icon": "siRedis" },
+    { "name": "Drizzle", "icon": "siDrizzle" },
+    { "name": "Docker", "icon": "siDocker" },
+    { "name": "NATS", "icon": "siNatsdotio" },
+    { "name": "Kafka", "icon": "siApachekafka" },
+    { "name": "TanStack", "icon": "siTanstack" },
+    { "name": "Turborepo", "icon": "siTurborepo" }
+  ],
+  "projects": [
+    {
+      "name": "SAGA",
+      "repo": "Saga-comic-sans/saga-core",
+      "url": "https://github.com/Saga-comic-sans/saga-core",
+      "description": "Distributed, local-first hospital management. Each hospital runs its own Go node; nodes talk over mTLS with gRPC reads and NATS JetStream sends, PD membership and federated learning.",
+      "language": "Go",
+      "tags": ["NATS", "gRPC", "mTLS"]
+    },
+    {
+      "name": "MCID",
+      "repo": "MicroClub-USTHB/MCID",
+      "url": "https://github.com/MicroClub-USTHB/MCID",
+      "description": "Sign in once, recognized across Micro Club. NestJS 11 identity API, Next.js 16 admin panel and an npm CLI in one Turborepo. Top contributor, 770+ commits.",
+      "language": "TypeScript",
+      "tags": ["NestJS", "Drizzle", "Redis"]
+    },
+    {
+      "name": "ITZA",
+      "repo": "ITZA-SPACE/itza",
+      "url": "https://github.com/ITZA-SPACE/itza",
+      "description": "See Earth through time. Reads a field's history from NASA satellite data and replays past and 2050 seasons on candidate crop rotations in a pure TypeScript engine.",
+      "language": "TypeScript",
+      "tags": ["NASA POWER", "FastAPI", "Workers"]
+    },
+    {
+      "name": "Nadjet",
+      "repo": "Nadjeet/nadjet",
+      "url": "https://github.com/Nadjeet/nadjet",
+      "description": "AI road-crash detection for Algeria. Vision workers watch RTSP camera feeds, then the API routes the right unit and hospital, with SMS alerts when there is no mobile data.",
+      "language": "Python",
+      "tags": ["vLLM", "PostGIS", "RTSP"]
+    },
+    {
+      "name": "Creator Analytics",
+      "repo": "BenAbdou1001/creator-analytics",
+      "url": "https://github.com/BenAbdou1001/creator-analytics",
+      "description": "Self-hosted archive for YouTube, TikTok, Instagram and LinkedIn analytics, with provenance on every number and an MCP server so AI agents use the same logic.",
+      "language": "TypeScript",
+      "tags": ["MCP", "PostgreSQL", "Self-hosted"]
+    },
+    {
+      "name": "Mayda",
+      "repo": "Mayda-enigma/mayda-frontend",
+      "url": "https://github.com/Mayda-enigma/mayda-frontend",
+      "description": "Multi-brand restaurant platform: 3D menu previews, real-time order tracking, a FastAPI backend and a voice assistant that takes orders and reservations.",
+      "language": "TypeScript",
+      "tags": ["3D", "FastAPI", "Voice AI"]
+    }
+  ],
+  "links": [
+    { "label": "Portfolio", "handle": "abdallahbenassloundev.me", "url": "https://abdallahbenassloundev.me", "icon": "globe" },
+    { "label": "LinkedIn", "handle": "abdallah-benassloune", "url": "https://www.linkedin.com/in/abdallah-benassloune/", "icon": "linkedin" },
+    { "label": "Email", "handle": "benasslounabdallah", "url": "mailto:benasslounabdallah@gmail.com", "icon": "siGmail" },
+    { "label": "X", "handle": "@BenAbdo76298345", "url": "https://x.com/BenAbdo76298345", "icon": "siX" },
+    { "label": "Instagram", "handle": "@benabdou_86", "url": "https://www.instagram.com/benabdou_86", "icon": "siInstagram" },
+    { "label": "Facebook", "handle": "PartTimeWarrior0", "url": "https://www.facebook.com/PartTimeWarrior0", "icon": "siFacebook" }
+  ],
+  "lainGif": "profile/lain.gif"
+}
